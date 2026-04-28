@@ -1,5 +1,5 @@
 M GYM Customer Churn Analysis & Insight Exploration by Region
-
+![Dashboard](images/mgym_churn_analysis.png)
 This project analyzes customer churn behavior in M GYM using a Business Intelligence approach.
 The objective is to identify patterns of churn across different regions and provide data-driven insights that can support more effective retention strategies.
 
